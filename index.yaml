@@ -1,0 +1,14 @@
+apiVersion: v1
+entries:
+  helloworld:
+  - apiVersion: v2
+    appVersion: 1.16.0
+    created: "2025-09-24T15:40:04.0518747+05:30"
+    description: A Helm chart for Kubernetes
+    digest: 24ab36df843c18edeb6d82c0c4c726e3759ec3b6f5be6bce79a29bf9fafaee4f
+    name: helloworld
+    type: application
+    urls:
+    - helloworld-0.1.0.tgz
+    version: 0.1.0
+generated: "2025-09-24T15:40:04.0467539+05:30"
