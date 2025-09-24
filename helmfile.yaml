@@ -1,0 +1,6 @@
+--- 
+releases:
+
+  - name: helloworldrelease
+    chart: ./helloworld
+    installed: true
